@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Results Portal | DNR College</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Search Section -->
+        <header class="header">
+            <h1 class="title">DNR College Results Portal</h1>
+            <p class="subtitle">Enter your roll number to check your semester results</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="rollNumberInput" placeholder="Enter Roll Number (e.g., 225270001)"
+                autocomplete="off">
+            <button id="searchBtn">Check Result</button>
+        </div>
+
+        <!-- Error Message -->
+        <div id="errorMsg" class="error-msg" style="display: none;">
+            Student record not found. Please check the roll number and try again.
+        </div>
+
+        <!-- Loading Indicator -->
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Fetching results...</p>
+        </div>
+
+        <!-- Results Section -->
+        <div id="resultsSection" class="results-container" style="display: none;">
+            <div class="student-info">
+                <div class="info-item">
+                    <span class="label">Roll Number:</span>
+                    <span class="value" id="resRollNumber"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Name:</span>
+                    <span class="value" id="resName"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Study Program:</span>
+                    <span class="value" id="resProgram"></span>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>SUBJECT</th>
+                            <th>INTERNAL</th>
+                            <th>EXTERNAL</th>
+                            <th>TOTAL</th>
+                            <th>Pass/Fail</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody">
+                        <!-- Dynamic content -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="summary-section">
+                <div class="summary-item">
+                    <span class="label">SGPA</span>
+                    <span class="value" id="resSGPA"></span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">GRAND TOTAL</span>
+                    <span class="value" id="resGrandTotal"></span>
+                </div>
+                <div class="summary-item result-status">
+                    <span class="label">RESULT</span>
+                    <span class="value status-pass" id="resFinalStatus"></span>
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <p>👉 This is a Computer-generated marks statement.</p>
+                <button onclick="window.print()" class="print-btn">Print Result</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
