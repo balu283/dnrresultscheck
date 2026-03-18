@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Updated list to match CSV headers exactly
         const subjects = [
             { name: 'ENGLISH-1', prefix: 'English-1' },
-            { name: 'TELUGU-1', prefix: 'Telugu-1' },
+            { name: 'TELUGU/SANSKRIT-1', prefix: 'Telugu/Sanskrit-1' },
             { name: 'SKILL AI-1', prefix: 'Skill AI-1' },
             { name: 'CS-1', prefix: 'CS-1' },
             { name: 'CS PRACTICAL-1', prefix: 'CS Practical-1' },
